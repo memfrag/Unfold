@@ -3,6 +3,15 @@
     <channel>
         <title>Unfold</title>
         <item>
+            <title>1.12.1</title>
+            <pubDate>Sat, 12 Dec 2026 23:17:20 +0100</pubDate>
+            <sparkle:version>1.12.1</sparkle:version>
+            <sparkle:shortVersionString>1.12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/memfrag/Unfold/releases/download/1.12.1/Unfold-1.12.1.dmg" length="5976583" type="application/octet-stream" sparkle:edSignature="PWsUAMom69qUHslRBx07aZlXg1xHMW/84mhMGeP/dhGvrUU3ipHde9ZROc5axtLt9Elf7YCBHhHVD0aHRDtcBQ=="/>
+        </item>
+        <item>
             <title>1.12.0</title>
             <pubDate>Fri, 23 Oct 2026 19:27:02 +0200</pubDate>
             <sparkle:version>1.12.0</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/memfrag/Unfold/releases/download/1.11.0/Unfold-1.11.0.dmg" length="4386335" type="application/octet-stream" sparkle:edSignature="dp6y9x8IAVE5DdRu62MM20l74BWfmqRGnuQlRmtbFeBAlJ3jKcXyvlKDRCfHqMMt91MLwUI5btj2N95S4kvjCQ=="/>
-        </item>
-        <item>
-            <title>1.10.0</title>
-            <pubDate>Sat, 26 Sep 2026 13:43:12 +0200</pubDate>
-            <sparkle:version>1.10.0</sparkle:version>
-            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.3</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/memfrag/Unfold/releases/download/1.10.0/Unfold-1.10.0.dmg" length="4358228" type="application/octet-stream" sparkle:edSignature="yhHoPo8RwRVB28INoup3Fpo0Ryu6RyLZQil9+3S9ePXnTQ+KivvLnoSiNoD540b01pejZqFShhBpnsMGk4xNBQ=="/>
         </item>
     </channel>
 </rss>
